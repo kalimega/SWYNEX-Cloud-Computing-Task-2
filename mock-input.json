@@ -1,0 +1,7 @@
+{
+    "project_name": "SWYNEX Demo",
+    "environment": "local",
+    "status": "active",
+    "storage_gb": 10,
+    "requests": 100
+}
